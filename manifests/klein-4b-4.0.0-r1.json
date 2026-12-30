@@ -1,0 +1,76 @@
+{
+  "id": "klein",
+  "version": "klein-4b-4.0.0-r1",
+  "component": "canvas-klein",
+  "componentVersion": "4.0.0",
+  "archive": {
+    "bytes": 15980159382,
+    "name": "canvas-klein-4.0.0.zip",
+    "sha256": "2fe606bb0a416955bfec4dcd2613068aa32d69618495bdc7cd6143062d52bea1",
+    "task": "v0.8.8"
+  },
+  "parts": [
+    {
+      "bytes": 1610612736,
+      "name": "canvas-klein-4.0.0.zip.001",
+      "sha256": "f52186875f373f240e9a2eefc843ec90de513323f2013b166e1226bc6eff5452",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.001"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-klein-4.0.0.zip.002",
+      "sha256": "ddf68df755d37b2e7433435e10dc5e16023fbc0540d1c036368158d892b1e77e",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.002"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-klein-4.0.0.zip.003",
+      "sha256": "1e6eb9a154e8c30f0154fcd8083ca967d04546696f386222cb5aedf9435debc5",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.003"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-klein-4.0.0.zip.004",
+      "sha256": "8c553fbb338ed69f7baa9bca86a0ffc269ef0ad7c9bd0703596518e4f1542f15",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.004"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-klein-4.0.0.zip.005",
+      "sha256": "d506e5962effe773f124e3c42a395841dc2973ec29926e894abbfc5f2fd5c8c8",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.005"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-klein-4.0.0.zip.006",
+      "sha256": "538645e3fb9be90f0f04c331476080eaf9ee09f7cc3b6bd108724b539a0fbcfa",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.006"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-klein-4.0.0.zip.007",
+      "sha256": "d5fa13d8ad85ae2d3f2b2f65f396e596baab47dd16ed9ae0efaf07127682bff3",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.007"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-klein-4.0.0.zip.008",
+      "sha256": "7bbbf15a28a2605fd288e56d7e0045267db44ac9156a9285eea59f50bb90ca5c",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.008"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-klein-4.0.0.zip.009",
+      "sha256": "9845da417d7eb06d29e0d9f16434711990a370002434dd90ac164c472e976a86",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.009"
+    },
+    {
+      "bytes": 1484644758,
+      "name": "canvas-klein-4.0.0.zip.010",
+      "sha256": "dd6e30ab5a15ae10a47fa1f343f6ce3a4848f64f7035f52514ac07c88bc1bfa8",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-klein-4.0.0.zip.010"
+    }
+  ],
+  "archives": [],
+  "licensePath": "models/LICENSE.md"
+}

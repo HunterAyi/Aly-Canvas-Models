@@ -1,0 +1,127 @@
+{
+  "id": "seed-vc",
+  "version": "seed-vc-v1-r1",
+  "archives": [
+    {
+      "name": "seed-vc-v1-r1-main.zip",
+      "bytes": 1442418305,
+      "sha256": "5892436edad550155a1ec0cd1040e777c4320b71d419da631ff1a07c192cb80f",
+      "url": "https://github.com/HunterAyi/Aly-Canvas-Models/releases/download/seed-vc-v1-r1/seed-vc-v1-r1-main.zip",
+      "files": [
+        {
+          "path": "DiT_seed_v2_uvit_whisper_small_wavenet_bigvgan_pruned.pth",
+          "origin": "https://huggingface.co/Plachta/Seed-VC/resolve/257283f9f41585055e8f858fba4fd044e5caed6e/DiT_seed_v2_uvit_whisper_small_wavenet_bigvgan_pruned.pth",
+          "bytes": 440312082,
+          "sha256": "8ec8841b20bb46df9f7e8e570a6946a4b87b940133c7f0e778487ff33841f720"
+        },
+        {
+          "path": "DiT_seed_v2_uvit_whisper_base_f0_44k_bigvgan_pruned_ft_ema_v2.pth",
+          "origin": "https://huggingface.co/Plachta/Seed-VC/resolve/257283f9f41585055e8f858fba4fd044e5caed6e/DiT_seed_v2_uvit_whisper_base_f0_44k_bigvgan_pruned_ft_ema_v2.pth",
+          "bytes": 820865494,
+          "sha256": "42aef93ffe65857c840d270252fa040f7ba04514945ec460f3ac1ac2a96de684"
+        },
+        {
+          "path": "config_dit_mel_seed_uvit_whisper_small_wavenet.yml",
+          "origin": "https://huggingface.co/Plachta/Seed-VC/resolve/257283f9f41585055e8f858fba4fd044e5caed6e/config_dit_mel_seed_uvit_whisper_small_wavenet.yml",
+          "bytes": 2289,
+          "sha256": "27a91ac41bdb41d0b6951c63642d791b4a70d60b9fc5550eb645f9ddcb3c94da"
+        },
+        {
+          "path": "config_dit_mel_seed_uvit_whisper_base_f0_44k.yml",
+          "origin": "https://huggingface.co/Plachta/Seed-VC/resolve/257283f9f41585055e8f858fba4fd044e5caed6e/config_dit_mel_seed_uvit_whisper_base_f0_44k.yml",
+          "bytes": 2408,
+          "sha256": "ff86f343b08c2def405f075022eeb10dafba23c4eda36d151010f4ca6d7a1a0a"
+        },
+        {
+          "path": "rmvpe.pt",
+          "origin": "https://huggingface.co/lj1995/VoiceConversionWebUI/resolve/main/rmvpe.pt",
+          "bytes": 181184272,
+          "sha256": "6d62215f4306e3ca278246188607209f09af3dc77ed4232efdd069798c4ec193"
+        }
+      ]
+    },
+    {
+      "name": "seed-vc-v1-r1-speech.zip",
+      "bytes": 995269796,
+      "sha256": "572d18f1aa2df0adc470a5907d04e3f29819eecab00031912aceee85ca49d8f4",
+      "url": "https://github.com/HunterAyi/Aly-Canvas-Models/releases/download/seed-vc-v1-r1/seed-vc-v1-r1-speech.zip",
+      "files": [
+        {
+          "path": "campplus_cn_common.bin",
+          "origin": "https://huggingface.co/funasr/campplus/resolve/e4b6ede7ce16997aff4ae69fbca1f0175e2afede/campplus_cn_common.bin",
+          "bytes": 28036335,
+          "sha256": "3388cf5fd3493c9ac9c69851d8e7a8badcfb4f3dc631020c4961371646d5ada8"
+        },
+        {
+          "path": "whisper/config.json",
+          "origin": "https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/config.json",
+          "bytes": 1967,
+          "sha256": "e6a2b489da1b5aed65a8eb8d1e7466fa867ad5643a8bc138ba708bd56b2875c4"
+        },
+        {
+          "path": "whisper/preprocessor_config.json",
+          "origin": "https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/preprocessor_config.json",
+          "bytes": 184990,
+          "sha256": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666"
+        },
+        {
+          "path": "whisper/model.safetensors",
+          "origin": "https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/model.safetensors",
+          "bytes": 966995080,
+          "sha256": "1d7734884874f1a1513ed9aa760a4f8e97aaa02fd6d93a3a85d27b2ae9ca596b"
+        }
+      ]
+    },
+    {
+      "name": "seed-vc-v1-r1-bigvgan.zip",
+      "bytes": 938323702,
+      "sha256": "1fd1c4d5897878c6926cbf58a62dd203ce7ffe7ecef2b5a39cc772f642aeeafc",
+      "url": "https://github.com/HunterAyi/Aly-Canvas-Models/releases/download/seed-vc-v1-r1/seed-vc-v1-r1-bigvgan.zip",
+      "files": [
+        {
+          "path": "bigvgan22/config.json",
+          "origin": "https://huggingface.co/nvidia/bigvgan_v2_22khz_80band_256x/resolve/633ff708ed5b74903e86ff1298cf4a98e921c513/config.json",
+          "bytes": 1405,
+          "sha256": "88a1f47acf747db0b21e97a389d838566147f7a5464583ff5c8d819d870f03ee"
+        },
+        {
+          "path": "bigvgan22/bigvgan_generator.pt",
+          "origin": "https://huggingface.co/nvidia/bigvgan_v2_22khz_80band_256x/resolve/633ff708ed5b74903e86ff1298cf4a98e921c513/bigvgan_generator.pt",
+          "bytes": 449228171,
+          "sha256": "e95ba25972d3de0628d99cd156e9315a9c018899bf739988959ebe3544080ced"
+        },
+        {
+          "path": "bigvgan44/config.json",
+          "origin": "https://huggingface.co/nvidia/bigvgan_v2_44khz_128band_512x/resolve/95a9d1dcb12906c03edd938d77b9333d6ded7dfb/config.json",
+          "bytes": 1403,
+          "sha256": "65b7f487bfaf15256056a75f6667ef5f640214c981922a111927873705ea4ddb"
+        },
+        {
+          "path": "bigvgan44/bigvgan_generator.pt",
+          "origin": "https://huggingface.co/nvidia/bigvgan_v2_44khz_128band_512x/resolve/95a9d1dcb12906c03edd938d77b9333d6ded7dfb/bigvgan_generator.pt",
+          "bytes": 489041291,
+          "sha256": "d9fe7ec6bd0b44ed9d66973d5012d8181c1570b01e5c72df51973e241dccd357"
+        }
+      ]
+    }
+  ],
+  "external": [
+    {
+      "path": "source.zip",
+      "origin": "https://codeload.github.com/Plachtaa/seed-vc/zip/51383efd921027683c89e5348211d93ff12ac2a8",
+      "bytes": 49003480,
+      "sha256": "72a27a1d20efec1489041eac2854e3e1c9c23d650ac15900821ad3ab367f0290",
+      "reason": "upstream-source",
+      "hosted": false
+    },
+    {
+      "path": "hdemucs_high_trained.pt",
+      "origin": "https://download.pytorch.org/torchaudio/models/hdemucs_high_trained.pt",
+      "bytes": 334697255,
+      "sha256": "a004b2790d73ffeaa535db458a1a79b539dfdbafbccc31f275d07e632ebd7816",
+      "reason": "research-only",
+      "hosted": false
+    }
+  ],
+  "complete": false
+}

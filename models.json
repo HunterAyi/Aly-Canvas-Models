@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "klein",
+      "name": "FLUX.2 Klein 4B",
+      "version": "klein-4b-4.0.0-r1",
+      "release": "https://github.com/HunterAyi/Aly-Canvas-Models/releases/tag/klein-4b-4.0.0-r1",
+      "manifest": "manifests/klein-4b-4.0.0-r1.json",
+      "sha256": "3be26ff6b986679470ed32cd53bd76ae189aceedb128a0a6bb9045c13ae64006",
+      "hostedBytes": 15980159382,
+      "coverage": "full"
+    },
+    {
+      "id": "indextts",
+      "name": "IndexTTS 2.0",
+      "version": "indextts-2.0.0-r1",
+      "release": "https://github.com/HunterAyi/Aly-Canvas-Models/releases/tag/indextts-2.0.0-r1",
+      "manifest": "manifests/indextts-2.0.0-r1.json",
+      "sha256": "750f0d855352fb0b4c102a1775f6302bbd1dc2ceb37925c5b37e68b110de1cec",
+      "hostedBytes": 8872359351,
+      "coverage": "full"
+    },
+    {
+      "id": "whisper-small",
+      "name": "Whisper Small",
+      "version": "whisper-small-openfilm-0.5.5-r1",
+      "release": "https://github.com/HunterAyi/Aly-Canvas-Models/releases/tag/whisper-small-openfilm-0.5.5-r1",
+      "manifest": "manifests/whisper-small-openfilm-0.5.5-r1.json",
+      "sha256": "27a1ac3ee445cda66ea53501ebdbf8ba6e5b0cab32716d81f12f5c547bf8d056",
+      "hostedBytes": 267675545,
+      "coverage": "full"
+    },
+    {
+      "id": "whisper-large-v3-turbo",
+      "name": "Whisper Large v3 Turbo",
+      "version": "whisper-large-v3-turbo-openfilm-0.5.5-r1",
+      "release": "https://github.com/HunterAyi/Aly-Canvas-Models/releases/tag/whisper-large-v3-turbo-openfilm-0.5.5-r1",
+      "manifest": "manifests/whisper-large-v3-turbo-openfilm-0.5.5-r1.json",
+      "sha256": "032bedbad19a1eccccf5670c84708692f4a20ab706bced2c855f3927a66e29af",
+      "hostedBytes": 1103749273,
+      "coverage": "full"
+    },
+    {
+      "id": "seed-vc",
+      "name": "Seed-VC V1",
+      "version": "seed-vc-v1-r1",
+      "release": "https://github.com/HunterAyi/Aly-Canvas-Models/releases/tag/seed-vc-v1-r1",
+      "manifest": "manifests/seed-vc-v1-r1.json",
+      "sha256": "a5253b3d3ffb82b2d6cf298efc7be1fa0fed89153f1982601d6cc97d26d32b37",
+      "hostedBytes": 3376011803,
+      "coverage": "partial"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "indextts",
+  "version": "indextts-2.0.0-r1",
+  "component": "canvas-indextts",
+  "componentVersion": "2.0.0",
+  "archive": {
+    "bytes": 8872359351,
+    "name": "canvas-indextts-2.0.0.zip",
+    "sha256": "9d94f21717d62899b2a6eaa3174a86dc799a03b23cdd30fe8ad8685905d8648e",
+    "task": "v0.8.8"
+  },
+  "parts": [
+    {
+      "bytes": 1610612736,
+      "name": "canvas-indextts-2.0.0.zip.001",
+      "sha256": "92dd8c35ac5071768422baa4abba0cc1f2326b4716eceba5e9418e8bc4b0a555",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-indextts-2.0.0.zip.001"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-indextts-2.0.0.zip.002",
+      "sha256": "e7acb08e569ea3e8761c73f1fdb706cfc4f9fc39b3103186d89d8b4e38f4a625",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-indextts-2.0.0.zip.002"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-indextts-2.0.0.zip.003",
+      "sha256": "db92c8ea7badac06d358991824e41a479ae6ed631ac6d1dca6b3adb3d496c2be",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-indextts-2.0.0.zip.003"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-indextts-2.0.0.zip.004",
+      "sha256": "684ebb8f2344d939dc1c44befeac6713ac8717ffecbb55974a3ac13022f6d9ea",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-indextts-2.0.0.zip.004"
+    },
+    {
+      "bytes": 1610612736,
+      "name": "canvas-indextts-2.0.0.zip.005",
+      "sha256": "3d52aa828c90c43e829b85d3c9f32db4dc95c03a8df821038c900b43033696da",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-indextts-2.0.0.zip.005"
+    },
+    {
+      "bytes": 819295671,
+      "name": "canvas-indextts-2.0.0.zip.006",
+      "sha256": "a278b51806c145e562f848738ae17f14bb6c8a2c87d4f0f180c49f86ba0500e9",
+      "url": "https://github.com/HunterAyi/Aly-Canvas/releases/download/v0.8.8/canvas-indextts-2.0.0.zip.006"
+    }
+  ],
+  "archives": [],
+  "licensePath": "LICENSE_ZH.txt"
+}
